@@ -42,17 +42,35 @@ table {
   overflow: hidden;
 }
 
-.news-toggle {
+.home-news {
+  padding-bottom: 3rem;
+}
+
+.home-news .news-toggle {
+  appearance: none;
+  display: block;
+  margin: 0 0 0 auto;
   padding: 0;
-  background: none;
   border: 0;
-  color: var(--global-theme-color);
+  background: transparent;
+  color: var(--global-text-color);
+  font: inherit;
   cursor: pointer;
+
+  &[hidden] {
+    display: none;
+  }
 
   &:hover,
   &:focus-visible {
+    color: var(--global-theme-color);
     text-decoration: underline;
   }
+}
+
+.home-news td .news-toggle {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
 }
 
 a,

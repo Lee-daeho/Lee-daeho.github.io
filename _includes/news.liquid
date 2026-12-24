@@ -1,4 +1,4 @@
-<div class="news">
+<div class="news{% if include.limit %} home-news{% endif %}">
   {% if site.news != blank %}
     {% assign news_size = site.news | size %}
     <div class="table-responsive">
@@ -33,7 +33,7 @@
     {% if include.limit %}
       <button
         type="button"
-        class="news-toggle mb-4"
+        class="news-toggle"
         aria-controls="news-list"
         aria-expanded="false"
         data-initial-limit="{{ page.announcements.initial_limit }}"
