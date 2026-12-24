@@ -35,6 +35,26 @@ table {
   }
 }
 
+.news-preview.is-collapsed {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+.news-toggle {
+  padding: 0;
+  background: none;
+  border: 0;
+  color: var(--global-theme-color);
+  cursor: pointer;
+
+  &:hover,
+  &:focus-visible {
+    text-decoration: underline;
+  }
+}
+
 a,
 table.table a {
   color: var(--global-theme-color);
